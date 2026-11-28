@@ -106,16 +106,15 @@ Then you should be able to enable VPN via Network settings
 ## Make a Screenshot
 
 * In Phosh, you can activate a system menu with the long power button press, and one of the 4 options in it is making a screenshot.
-    The screenshot will be taken immediately and copied to the Wayland clipboard. You will have then to paste it to the file,
-    for example with the `wl-paste` command. First install the `wl-clipboard` package if not installed yet
-    (`sudo apt install wl-clipboard`). Then run the paste-and-save command in your terminal or [SSH session](tips.md#how-to-connect-via-ssh)
-    as follows:
+    The screenshot will be copied to the Wayland clipboard, so you will need then to paste it into a file - for example with the `wl-paste`
+    command. First install the `wl-clipboard` package if not installed yet (`sudo apt install wl-clipboard`). Then run the paste-and-save
+    command in your terminal or [SSH session](tips.md#how-to-connect-via-ssh) as follows:
 
     ```bash
     wl-paste > ~/Pictures/"$(date +'%Y-%m-%d_%H:%M:%S').png"
     ```
-* Phosh power button menu makes screenshot immediately, so you have all the chances to get screenshot of this exact menu. Instead, you
-    can use `grim` command to make screenshot completely from the command line. First install the `grim` package if not installed yet
+* Previous method takes screenshot immediately, so you have all the chances to get screenshot of the power button menu. Alternatively, you
+    can use `grim` command to trigger screenshot from the command line. First install the `grim` package if not installed yet
     (`sudo apt install grim`). Then run the command in your terminal or [SSH session](tips.md#how-to-connect-via-ssh) as follows:
 
     ```bash
@@ -126,8 +125,9 @@ Then you should be able to enable VPN via Network settings
 
 First install the `wf-recorder` package if not installed yet (`sudo apt install wf-recorder`). Then run the `wf-recorder` command in your terminal
 or [SSH session](tips.md#how-to-connect-via-ssh). If run without arguments, it starts writing video of the current Wayland session to the
-`recording.mkv` file in your home directory. Recording can be stopped from the same terminal or SSH session, by pressing the CTRL+C. For file name
-and various file format options, see the help, or the wf-recording man page (run `sudo apt install man` if not installed).
+`recording.mkv` file in your home directory. Recording can be stopped from the same terminal or SSH session by pressing `CTRL+C`. 
+Information on how to specify a filename, as well as various format options, can be found in the `wf-recording` help or its man page
+(run `sudo apt install man` if not installed).
 
 ## Enable desktop mode without a monitor plugged in
 
