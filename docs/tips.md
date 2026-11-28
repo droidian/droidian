@@ -105,7 +105,7 @@ Then you should be able to enable VPN via Network settings
 
 ## Make a Screenshot
 
-* In Phosh, you can activate a system menu with the long power button press, and one of the 4 options in it is making a screenshot.
+* In Phosh, you can activate a system menu by long-pressing the power button. Оne of the 4 options in it is making a screenshot.
     The screenshot will be copied to the Wayland clipboard, so you will need then to paste it into a file - for example with the `wl-paste`
     command. First install the `wl-clipboard` package if not installed yet (`sudo apt install wl-clipboard`). Then run the paste-and-save
     command in your terminal or [SSH session](tips.md#how-to-connect-via-ssh) as follows:
