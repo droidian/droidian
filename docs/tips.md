@@ -127,7 +127,7 @@ Then you should be able to enable VPN via Network settings
 First install the `wf-recorder` package if not installed yet (`sudo apt install wf-recorder`). Then run the `wf-recorder` command in your terminal
 or [SSH session](tips.md#how-to-connect-via-ssh). If run without arguments, it starts writing video of the current Wayland session to the
 `recording.mkv` file in your home directory. Recording can be stopped from the same terminal or SSH session, by pressing the CTRL+C. For file name
-and various file format options, see the help, or the wl-recording man page (run `sudo apt install man` if not installed).
+and various file format options, see the help, or the wf-recording man page (run `sudo apt install man` if not installed).
 
 ## Enable desktop mode without a monitor plugged in
 
