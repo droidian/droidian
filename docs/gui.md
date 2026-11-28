@@ -8,7 +8,10 @@ These graphical shells rely on different software stack under the hood, and prov
 
 ## Choosing Phosh
 
-[Phosh](https://phosh.mobi/) is the default GUI for Droidian, and therefore it is well tested and contains more bugfixes related  to the Droidian adaptation. It is a recommended choice for new users. 
+[Phosh](https://phosh.mobi/) is the default GUI for Droidian, and therefore it is well tested and contains more bugfixes related  to the Droidian adaptation. It is a recommended choice for new users.
+
+:-------------------------------:|:-------------------------:
+![Phosh lock screen](../assets/images/phosh01.png) | ![Phosh apps menu](../assets/images/phosh02.png)
 
 * Phosh is available for all supported phones, both for the **current** and **next** [versions](versions.md). Images based on phosh have can be easily guessed by the image file name, for example:
 
@@ -32,6 +35,9 @@ Also, it would be a wise choice to backup all valuable data and configuration fi
 ## Choosing Plasma mobile
 
 [Plasma Mobile](https://plasma-mobile.org/) GUI has experimental status in Droidian, which means that it may have (and highly probably has!) bugs, and is generally less polished from the Droidian adaptation point of view.
+
+:-------------------------------:|:-------------------------:
+![Plasma quick settings tiles](../assets/images/plasma01.png) | ![Plasma home screen](../assets/images/plasma02.png)
 
 * Pre-built flashable Plasma Mobile images are available for *some* supported phones, both for the **current** and **next** [versions](versions.md). Images based on plasma-mobile mention `plamo-wf-experimental` in the image file name, for example:
 
