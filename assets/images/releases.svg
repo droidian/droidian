@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg version="1.2" width="196.19mm" height="80.3mm" viewBox="986 3144 19619 8030" preserveAspectRatio="xMidYMid" fill-rule="evenodd" stroke-width="28.222" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" xmlns:ooo="http://xml.openoffice.org/svg/export" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:presentation="http://sun.com/xmlns/staroffice/presentation" xmlns:smil="http://www.w3.org/2001/SMIL20/" xmlns:anim="urn:oasis:names:tc:opendocument:xmlns:animation:1.0" xmlns:svg="urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0" xml:space="preserve">
@@ -155,7 +158,7 @@
   <g class="TextShape">
    <g id="id12">
     <rect class="BoundingBox" stroke="none" fill="none" x="4560" y="4067" width="2903" height="726"/>
-    <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="4810" y="4577"><tspan font-family="Arial, sans-serif" font-size="423px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="2400" fill="rgb(255,255,255)" stroke="none" style="white-space: pre">Droidian 101</tspan></tspan></tspan></text>
+    <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="4810" y="4577"><tspan font-family="Arial, sans-serif" font-size="423px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="2400" fill="rgb(255,255,255)" stroke="none" style="white-space: pre">Droidian {{ site.releases.current }}</tspan></tspan></tspan></text>
    </g>
   </g>
   <g class="TextShape">
@@ -228,7 +231,7 @@
   <g class="TextShape">
    <g id="id22">
     <rect class="BoundingBox" stroke="none" fill="none" x="14160" y="4067" width="2903" height="726"/>
-    <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="14410" y="4577"><tspan font-family="Arial, sans-serif" font-size="423px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="2400" fill="rgb(255,255,255)" stroke="none" style="white-space: pre">Droidian 102</tspan></tspan></tspan></text>
+    <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="14410" y="4577"><tspan font-family="Arial, sans-serif" font-size="423px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="2400" fill="rgb(255,255,255)" stroke="none" style="white-space: pre">Droidian {{ site.releases.next }}</tspan></tspan></tspan></text>
    </g>
   </g>
   <g class="TextShape">
