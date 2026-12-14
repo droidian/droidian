@@ -2,9 +2,11 @@
 title: Droidian versions
 ---
 
-Being based on Debian, Droidian follows it's rolling release scheme with stable and testing versions of the distro. Each time there is a stable version called **current**, and an unstable/testing version called **next**. These versions also have predictable numbering: for example, if the current stable version of Droidian is **101**, then the version under testing would be **102**. The **current**'s version number is mentioned in the name of [Droidian release](https://github.com/droidian-images/droidian/releases) – something like [Droidian 101 (patchlevel 2025-11-30)](https://github.com/droidian-images/droidian/releases/tag/droidian%2F101.20251130), as well as in the appropriate image names). 
+Being based on Debian, Droidian follows it's rolling release scheme with stable and testing versions of the distro. Each time there is a stable version called **current**, and an unstable/testing version called **next**. These versions also have predictable numbering: for example, if the current stable version of Droidian is **{{ site.releases.current }}**, then the version under testing would be **{{ site.releases.next }}**. The **current**'s version number is mentioned in the name of [Droidian release](https://github.com/droidian-images/droidian/releases) – something like [Droidian 101 (patchlevel 2025-11-30)](https://github.com/droidian-images/droidian/releases/tag/droidian%2F101.20251130), as well as in the appropriate image names).
 
-During the development, the **next** version of Droidian will be declared as as stable with the appropriate version numbers increment. In context of the previous example, **current** should become **102**, while the new **next** version should probably get version number **103**.
+![Droidian releases](../assets/images/releases.svg)
+
+During the development, the **next** version of Droidian will be declared as as stable with the appropriate version numbers increment. In context of the previous example, **current** should become **{{ site.releases.next }}**, while the new **next** version should probably get version number **{{ site.releases.next | plus: 1 }}**.
 
 ## The "current" (stable version)
 
