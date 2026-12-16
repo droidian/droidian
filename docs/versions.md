@@ -6,7 +6,7 @@ Being based on Debian, Droidian follows it's rolling release scheme with stable 
 
 ![Droidian releases](../assets/images/releases.svg)
 
-During the development, the **next** version of Droidian will be declared as as stable with the appropriate version numbers increment. In context of the previous example, **current** should become **{{ site.releases.next }}**, while the new **next** version should probably get version number **{{ site.releases.next | plus: 1 }}**.
+During the development, the **next** version of Droidian will be declared as stable with the appropriate version numbers increment. In context of the previous example, **current** should become **{{ site.releases.next }}**, while the new **next** version should probably get version number **{{ site.releases.next | plus: 1 }}**.
 
 ## The "current" (stable version)
 
